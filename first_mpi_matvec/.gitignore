@@ -1,0 +1,7 @@
+matvec_mpi
+*.csv
+plots*/
+__pycache__/
+.venv/
+venv/
+*.py[cod]
